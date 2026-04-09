@@ -4,51 +4,61 @@
     box-sizing: border-box;
 }
 
+/* 🌐 BODY */
 body {
-    background: url('Designer.jpg') no-repeat center center/cover;
     font-family: Arial, sans-serif;
-    min-height: 100vh;
     color: white;
+
+    background: url('Designer.jpg') no-repeat center center/cover;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-/* Logo */
-.logo {
-    position: fixed;
-    top: 10px;
-    left: 10px;
-    width: 60px;
+/* 📱 MOBILE BACKGROUND FIX */
+@media (max-width: 768px) {
+    body {
+        background: url('Designer-mobile.jpg') no-repeat center center;
+        background-size: cover;
+        background-attachment: fixed; /* 🔥 important */
+    }
 }
 
-/* Heading */
-#text {
-    font-size: 3rem;
+/* 📦 MAIN CONTAINER */
+.main-container {
     text-align: center;
+    padding: 20px;
+    max-width: 700px;
+}
+
+/* 🖼 LOGO CENTER */
+.logo {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+/* 📝 TITLE */
+.title {
+    font-size: 2.5rem;
     text-shadow: 2px 4px 10px orange;
 }
 
-/* Subtitle */
-#sssuhe {
-    font-size: 1.2rem;
-    text-align: center;
+/* SUBTITLE */
+.subtitle {
     margin-top: 10px;
+    font-size: 1.2rem;
 }
 
-/* Button Section */
-.container2 {
-    margin-top: 40px;
-    text-align: center;
-}
-.container {
-    text-align: center;
-    margin-top: 100px;
-}
-
-/* Button */
+/* 🔘 BUTTON */
 button {
+    margin-top: 30px;
     background: #5d6676;
     color: white;
     font-size: 18px;
-    padding: 12px 90px;
+    padding: 12px 30px;
     border-radius: 30px;
     border: none;
     cursor: pointer;
@@ -58,22 +68,17 @@ button:hover {
     background: #1a88c7;
 }
 
-/* Message */
+/* 💬 MESSAGE */
 #messageDisplay {
-    margin-top: 20px;
-    font-size: 24px;
-    max-width: 800px;
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
+    margin-top: 25px;
+    font-size: 20px;
     line-height: 1.6;
 }
 
-
-/* 📱 Mobile */
-@media (max-width: 1000px) {
-    #text {
-        font-size: 2rem;
+/* 📱 MOBILE */
+@media (max-width: 600px) {
+    .title {
+        font-size: 1.8rem;
     }
 
     #messageDisplay {
@@ -83,10 +88,5 @@ button:hover {
 
     button {
         width: 80%;
-    }
-}
-@media (max-width: 768px) {
-    body {
-        background: url('Designer_mobile.jpg') no-repeat center center/cover;
     }
 }
