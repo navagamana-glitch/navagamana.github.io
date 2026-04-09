@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('Designer.jpg') no-repeat center center/cover;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    color: white;
+}
+
+/* Logo */
+.logo {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: 60px;
+}
+
+/* Heading */
+#text {
+    font-size: 3rem;
+    text-align: center;
+    text-shadow: 2px 4px 10px orange;
+}
+
+/* Subtitle */
+#sssuhe {
+    font-size: 1.2rem;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* Button Section */
+.container2 {
+    margin-top: 40px;
+    text-align: center;
+}
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Button */
+button {
+    background: #5d6676;
+    color: white;
+    font-size: 18px;
+    padding: 12px 90px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1a88c7;
+}
+
+/* Message */
+#messageDisplay {
+    margin-top: 20px;
+    font-size: 24px;
+    max-width: 800px;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
+/* 📱 Mobile */
+@media (max-width: 1000px) {
+    #text {
+        font-size: 2rem;
+    }
+
+    #messageDisplay {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+
+    button {
+        width: 80%;
+    }
+}
+@media (max-width: 768px) {
+    body {
+        background: url('Designer_mobile.jpg') no-repeat center center/cover;
+    }
+}
